@@ -1,0 +1,1 @@
+This is a solo project leveraging Redux, React, express, and sequelize. The final site will be hosted on heroku. 
