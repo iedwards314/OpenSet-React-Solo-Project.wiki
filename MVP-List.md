@@ -5,25 +5,25 @@
 - Logged in users are directed to their profile page which displays their FMuseList.
 - Logged out users are directed to a page displaying several recent FMuseList.
 ## 2. Hosting on Heroku
-## 3. Sets
-- Logged in users can create a Set.
-- Logged in users can view Set.
-- Logged in users can remove Set.
-- Logged in users can edit Set.
-- All users can view all Set.
+## 3. Spots
+- Logged in users can create a Spot.
+- Logged in users can view Spot.
+- Logged in users can remove Spot.
+- Logged in users can edit Spot.
+- All users can view all Spot.
 ## 4. Bookings
-- Logged in users can create a booking for a Set.
-- Logged in users can view a booking for a Set.
-- Logged in users can edit a booking for a Set.
-- Logged in users can delete a booking for a Set.
+- Logged in users can create a booking for a Spot.
+- Logged in users can view a booking for a Spot.
+- Logged in users can edit a booking for a Spot.
+- Logged in users can delete a booking for a Spot.
 ## 5. Reviews
-- Logged in users can create a review for a Set.
-- Logged in users can edit their own review for a Set.
-- Logged in users can delete their own review for a Set.
-- Logged in users can view all reviews for a Set.
+- Logged in users can create a review for a Spot.
+- Logged in users can edit their own review for a Spot.
+- Logged in users can delete their own review for a Spot.
+- Logged in users can view all reviews for a Spot.
 ## 6. Favorites
-- Logged in users can add Set to their favorites list.
-- Logged in users can remove a Set to their favorites list.
+- Logged in users can add a Spot to their favorites list.
+- Logged in users can remove a Spot to their favorites list.
 - Logged in users can view their favorites list.
 ## 7. Production README
 - Brief explanation of what the app is and does.
