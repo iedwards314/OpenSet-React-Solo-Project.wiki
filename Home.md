@@ -1,1 +1,1 @@
-This is a solo project leveraging Redux, React, express, and sequelize. The final site will be hosted on heroku. 
+OpenSet is an AirBnB for movie, TV, and location specific theatre producers, set designers, or other miscellaneous performance project to find and retain "sets" for the scenes within these projects. This is a solo project leveraging Redux, React, express, and sequelize is hosted on heroku. 
