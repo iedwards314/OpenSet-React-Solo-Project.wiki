@@ -1,1 +1,1 @@
-![OpenSet-dbSchema](https://user-images.githubusercontent.com/93616191/156844023-78cf1da9-9688-42f4-97e2-af1374bbcfb4.png)
+<img width="944" alt="OpenSet-DB-Schema" src="https://user-images.githubusercontent.com/93616191/156888838-9aafedb9-d40b-4e05-96a4-e86c3c3fd0e9.png">
