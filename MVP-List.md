@@ -11,17 +11,16 @@
 - Logged in users can remove Spot.
 - Logged in users can edit Spot.
 - All users can view all Spot.
-## 4. Bookings
+## 4. Reviews
+- Logged in users can create a review for a Spot.
+- Logged in users can delete their own review for a Spot.
+- Logged in users can view all reviews for a Spot.
+## 5. Bookings (feature pending)
 - Logged in users can create a booking for a Spot.
 - Logged in users can view a booking for a Spot.
 - Logged in users can edit a booking for a Spot.
 - Logged in users can delete a booking for a Spot.
-## 5. Reviews
-- Logged in users can create a review for a Spot.
-- Logged in users can edit their own review for a Spot.
-- Logged in users can delete their own review for a Spot.
-- Logged in users can view all reviews for a Spot.
-## 6. Favorites
+## 6. Favorites (feature pending)
 - Logged in users can add a Spot to their favorites list.
 - Logged in users can remove a Spot to their favorites list.
 - Logged in users can view their favorites list.
